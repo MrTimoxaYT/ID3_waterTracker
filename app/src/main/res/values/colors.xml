@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sonic Indigo Design System — from Stitch -->
+
+    <!-- Primary -->
+    <color name="primary">#FFC0C1FF</color>
+    <color name="primary_container">#FF8083FF</color>
+    <color name="on_primary">#FF1000A9</color>
+    <color name="on_primary_container">#FF0D0096</color>
+
+    <!-- Secondary -->
+    <color name="secondary">#FFC0C1FF</color>
+    <color name="secondary_container">#FF42447B</color>
+
+    <!-- Tertiary (Cyan accent) -->
+    <color name="tertiary">#FF2FD9F4</color>
+    <color name="tertiary_container">#FF008395</color>
+
+    <!-- Error -->
+    <color name="error">#FFFFB4AB</color>
+    <color name="error_container">#FF93000A</color>
+    <color name="on_error">#FF690005</color>
+
+    <!-- Surface / Background -->
+    <color name="background">#FF13131B</color>
+    <color name="surface">#FF13131B</color>
+    <color name="surface_dim">#FF13131B</color>
+    <color name="surface_bright">#FF393841</color>
+    <color name="surface_container_lowest">#FF0D0D15</color>
+    <color name="surface_container_low">#FF1B1B23</color>
+    <color name="surface_container">#FF1F1F27</color>
+    <color name="surface_container_high">#FF292932</color>
+    <color name="surface_container_highest">#FF34343D</color>
+
+    <!-- On Surface -->
+    <color name="on_background">#FFE4E1ED</color>
+    <color name="on_surface">#FFE4E1ED</color>
+    <color name="on_surface_variant">#FFC7C4D7</color>
+
+    <!-- Outline -->
+    <color name="outline">#FF908FA0</color>
+    <color name="outline_variant">#FF464554</color>
+
+    <!-- Inverse -->
+    <color name="inverse_surface">#FFE4E1ED</color>
+    <color name="inverse_on_surface">#FF303038</color>
+    <color name="inverse_primary">#FF494BD6</color>
+
+    <!-- Legacy colors (keep for compatibility) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Counter state colors -->
+    <color name="state_green">#FF2E7D32</color>
+    <color name="state_green_light">#FF4CAF50</color>
+    <color name="state_orange">#FFE65100</color>
+    <color name="state_orange_light">#FFFF9800</color>
+    <color name="state_red">#FFC62828</color>
+    <color name="state_red_light">#FFF44336</color>
+</resources>
